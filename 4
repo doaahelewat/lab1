@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="سيرة ذاتية منسقة بـ CSS - دعاء سالم حليوات">
+  <title>دعاء سالم حليوات - سيرة ذاتية</title>
+  <style>
+    /* TODO 1: تنسيق الصفحة والخط */
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #121212;
+      color: #f4f4f4;
+      line-height: 1.7;
+      margin: 0;
+      padding: 20px;
+    }
+
+    /* TODO 6: ظل الحاوية */
+    .cv-container {
+      max-width: 900px;
+      margin: 0 auto;
+      background-color: #1e1e24;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 5px 30px rgba(0, 0, 0, 0.3);
+    }
+
+    /* TODO 2: رأس بخلفية متدرجة */
+    .cv-header {
+      background: linear-gradient(135deg, #1a1a2e, #16213e);
+      text-align: center;
+      padding: 30px 20px;
+      border-radius: 10px;
+      margin-bottom: 25px;
+    }
+
+    /* TODO 7: صورة دائرية */
+    .cv-header img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 3px solid #4caf50;
+      box-shadow: 0 4px 15px rgba(76, 175, 80, 0.35);
+      object-fit: cover;
+    }
+
+    /* TODO 3: وسوم على شكل مهارات */
+    .skills-list {
+      padding: 0;
+      margin: 15px 0;
+    }
+
+    .skills-list li {
+      display: inline-block;
+      list-style: none;
+      background: #2a2d3d;
+      padding: 5px 15px;
+      border-radius: 20px;
+      margin: 5px;
+    }
+
+    /* TODO 4: جدول منسق */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+    }
+
+    th, td {
+      border: 1px solid #3a3f54;
+      padding: 10px 14px;
+      text-align: right;
+    }
+
+    th {
+      background-color: #25293a;
+      color: #4caf50;
+    }
+
+    tr:nth-child(even) {
+      background-color: rgba(255, 255, 255, 0.04);
+    }
+
+    /* TODO 5: تنسيق الروابط */
+    a {
+      color: #4caf50;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+      opacity: 0.85;
+    }
+
+    section {
+      margin-bottom: 25px;
+    }
+
+    h2 {
+      border-bottom: 1px solid #33384d;
+      padding-bottom: 6px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 25px;
+      padding-top: 15px;
+      border-top: 1px solid #33384d;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cv-container">
+    <header class="cv-header">
+      <img src="https://via.placeholder.com/150x150" alt="صورة شخصية لدعاء سالم حليوات">
+      <h1>دعاء سالم حليوات</h1>
+      <p>مطور ويب | خريجة نظم المعلومات الإدارية</p>
+      <p>
+        البريد الإلكتروني: <a href="mailto:doaas2004d@gmail.com">doaas2004d@gmail.com</a> |
+        الهاتف: <a href="tel:+970123456789">+970 123 456 789</a> |
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </p>
+    </header>
+
+    <main>
+      <section id="about">
+        <h2>نبذة عني</h2>
+        <p>
+          خريجة نظم المعلومات الإدارية ولدي اهتمام قوي بتحليل الأعمال وتحليل البيانات وتطوير الويب الدلالي،
+          أحب التعلم وبناء مواقع وتطبيقات منظمة وسهلة الاستخدام باستخدام تقنيات الواجهة الأمامية مثل HTML و CSS و JavaScript.
+        </p>
+      </section>
+
+      <section id="skills">
+        <h2>المهارات</h2>
+        <ul class="skills-list">
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>JavaScript</li>
+          <li>Git &amp; GitHub</li>
+          <li>التصميم المتجاوب</li>
+          <li>حل المشكلات</li>
+          <li>Bootstrap</li>
+          <li>VS Code</li>
+        </ul>
+      </section>
+
+      <section id="education">
+        <h2>المؤهلات الدراسية</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>الدرجة العلمية</th>
+              <th>المؤسسة</th>
+              <th>السنة</th>
+              <th>الحالة</th>
+            </tr>
+            </thead>
+<tbody>
+<tr>
+<td>بكالوريوس نظم المعلومات الإدارية</td>
+<td>الجامعة الاقصى</td>
+<td>2023 - حتى الآن</td>
+<td>قيد الدراسة / متخرجة</td>
+</tr>
+<tr>
+<td>شهادة الثانوية العامة</td>
+<td>المدرسة البريج الثانوية</td>
+<td>2021- 2022</td>
+<td>مكتملة</td>
+</tr>
+<tr>
+<td>دورات عبر الإنترنت</td>
+<td>freeCodeCamp / Coursera</td>
+<td>2024</td>
+<td>مكتملة</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+<section id="projects">
+<h2>المشاريع</h2>
+<ul>
+<li>معرض أعمال شخصي (Portfolio) - موقع شخصي متجاوب مبني باستخدام HTML و CSS و JavaScript.</li>
+<li>تطبيق آلة حاسبة - آلة حاسبة بسيطة باستخدام JavaScript.</li>
+<li>تطبيق الطقس - يجلب بيانات الطقس من واجهة برمجية (API).</li>
+</ul>
+</section>
+
+<section id="contact">
+<h2>تواصل معي</h2>
+<p>
+<a href="mailto:doaas2004d@gmail.com">راسلني عبر البريد</a> |
+<a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a> |
+<a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+</p>
+</section>
+</main>
+
+<footer>
+<address>
+تواصل معي: <a href="mailto:doaas2004d@gmail.com">doaas2004d@gmail.com</a>
+</address>
+<p>&copy; <time datetime="2026">2026</time> دعاء سالم حليوات. جميع الحقوق محفوظة.</p>
+</footer>
+</div>
+
+</body>
+</html>
